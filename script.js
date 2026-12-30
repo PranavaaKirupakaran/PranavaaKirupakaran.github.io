@@ -104,17 +104,17 @@ const PROJECTS = [
     thumb: "assets/images/scrd_team.jpg",
     thumbPos: "center 80%",
     summary:
-      "Three years leading avionics software development for the Starsailor liquid rocket, now advising the team as Avionics Technical Consultant on hardware and architecture reviews.",
+      "Led the avionics software team through the launch of the Starsailor liquid rocket, transitioning to Avionics Technical Consultant in 2026 once the incoming leads were ready to take over.",
     techHeading: "Focus Areas",
     galleryHeading: "Team & Operations",
     tech: "Avionics Firmware Architecture · Hardware Troubleshooting · Systems Integration · Code Reviews · Mentorship",
     paragraphs: [
-      "Over three years as Avionics Software Lead, I directly led avionics software development across our flight computer, ground support electronics, and rocket engine test stand, setting the embedded firmware architecture and writing low-level C/C++ and RTOS code alongside managing a team of engineering students. I also worked heavily on bench and field hardware troubleshooting (isolating wiring faults, sensor bus issues, and board-level bugs alongside firmware bring-up) and coordinated electrical and mechanical interfaces with the propulsion and structures leads.",
-      "Since January 2026, I continue supporting the division as an Avionics Technical Consultant, participating in multidisciplinary design reviews and mentoring newer team members on embedded software design, board bring-up, and hardware-software integration."
+      "Over three years as Avionics Software Lead, I directly led avionics software development across our flight computer, ground support electronics, and rocket engine test stand, setting the embedded firmware architecture and writing low-level C/C++ and RTOS code alongside managing a team of engineering students. I guided the avionics software team all the way through the launch of the Starsailor liquid rocket, working heavily on bench and field hardware troubleshooting (isolating wiring faults, sensor bus issues, and board-level bugs alongside firmware bring-up) and coordinating electrical and mechanical interfaces with the propulsion and structures leads.",
+      "After launch, I focused on mentoring the incoming leads-in-training until I felt they were ready to carry the team forward independently. In early 2026, I stepped down as lead and transitioned into an Avionics Technical Consultant role, continuing to support multidisciplinary design reviews, hardware schematic feedback, and embedded systems mentorship."
     ],
     highlights: [
-      "Led avionics software development and embedded firmware architecture across 3 core systems (flight computer, GSE, and engine test stand).",
-      "Managed student firmware developers, task delegation, and C/C++ code reviews across the avionics team.",
+      "Led avionics software development and embedded firmware architecture across 3 core systems (flight computer, GSE, and engine test stand) through the launch of the Starsailor liquid rocket.",
+      "Managed student firmware developers, ran C/C++ code reviews, and mentored incoming leads-in-training until they were ready to take over the team independently in 2026.",
       "Led hands-on hardware-software troubleshooting during lab bring-up, static-fire campaigns, and launch-tower operations.",
       "Coordinated system-level integration between avionics, propulsion, and mechanical subdivisions, and continue advising on hardware schematics and architecture reviews."
     ],
