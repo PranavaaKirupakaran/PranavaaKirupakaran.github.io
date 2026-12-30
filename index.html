@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranavaa Kirupakaran — Embedded Systems &amp; Avionics Engineer</title>
+  <meta name="description" content="Engineering portfolio of Pranavaa Kirupakaran: Embedded Systems Developer, former Space Concordia Avionics Software Lead, B.Eng. Aerospace Engineering." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a href="#top" class="site-name">Pranavaa Kirupakaran</a>
+      <nav class="site-nav">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="assets/Pranavaa_Kirupakaran_CV_2026.pdf" target="_blank" rel="noopener">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <!-- INTRO / HERO -->
+    <section class="intro">
+      <div class="intro-text">
+        <h1>Embedded systems, avionics firmware, and hardware test engineering.</h1>
+        <p>
+          Hi, I'm <strong>Pranavaa Kirupakaran</strong>, an Aerospace Engineering graduate from Concordia University (Avionics &amp; Aerospace Systems) based in Montreal, QC. I currently work as an Embedded Systems Developer at <strong>Lightwave Technology</strong>, writing C/C++ firmware on Zephyr RTOS and building Python Hardware-in-the-Loop test benches.
+        </p>
+        <p>
+          Before Lightwave, I spent three years as Avionics Software Lead for the <strong>Space Concordia Rocketry Division</strong> (where I still help out as a Technical Consultant), leading firmware across our flight computer, ground support electronics, and rocket engine test stand.
+        </p>
+        <p>
+          Outside my day job, I also take on independent hardware and firmware design contracts, such as designing custom PCBs and writing real-time firmware for research lab test benches, and spend my free time working on personal projects focused on control systems.
+        </p>
+        <div class="intro-links">
+          <a href="assets/Pranavaa_Kirupakaran_CV_2026.pdf" target="_blank" rel="noopener" class="link-primary">Download CV (PDF)</a>
+          <a href="https://www.linkedin.com/in/pranavaa-kirupakaran-777b2735b" target="_blank" rel="noopener">LinkedIn</a>
+          <span class="sep">·</span>
+          <a href="mailto:pranavaa.kirupakaran@gmail.com">pranavaa.kirupakaran@gmail.com</a>
+          <span class="sep">·</span>
+          <span>Montreal, QC</span>
+          <span class="sep">·</span>
+          <span>English &amp; French</span>
+        </div>
+      </div>
+      <div class="intro-photos">
+        <figure class="intro-photo">
+          <img src="assets/images/home_1.jpg" alt="Pranavaa Kirupakaran working in the lab" />
+          <figcaption>In the Space Concordia lab.</figcaption>
+        </figure>
+        <figure class="intro-photo">
+          <img src="assets/images/starsailor_liftoff.jpg" alt="Starsailor liquid rocket lifting off from the launch rail" />
+          <figcaption>Starsailor liquid rocket lifting off the launch rail.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- PROJECTS -->
+    <section id="projects" class="block">
+      <div class="block-header">
+        <h2>Projects &amp; Engineering Work</h2>
+        <p class="block-sub">Click any card to read the full technical write-up and view photos.</p>
+      </div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- STATIC FIRE VIDEOS -->
+    <section class="block">
+      <div class="block-header">
+        <h2>Static-Fire Test Footage</h2>
+        <p class="block-sub">Live liquid rocket engine tests monitored and controlled using our test stand DAQ and ground support electronics.</p>
+      </div>
+      <div class="video-grid">
+        <figure class="video-item">
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/ZQ8lm6LtN8I" title="Space Concordia Hotfire 11" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <figcaption><strong>Hotfire 11</strong> — Launch Canada 2023 (1st place, Technological Advancement). Led avionics operations across ~40 sensors with automated valve/igniter control.</figcaption>
+        </figure>
+        <figure class="video-item">
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/764lJ4pUVwc" title="Space Concordia Hotfire 17" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <figcaption><strong>Hotfire 17</strong> — 30-second full-duration static fire (World Academic Impulse Record) running on our upgraded V3 National Instruments cDAQ system.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="block">
+      <div class="block-header">
+        <h2>Experience &amp; Education</h2>
+      </div>
+
+      <div class="cv-list">
+        <div class="cv-row">
+          <div class="cv-left">
+            <div class="cv-date">Sept 2025 – Present</div>
+            <div class="cv-loc">Montreal, QC</div>
+          </div>
+          <div class="cv-right">
+            <h3>Embedded Systems Developer, Lightwave Technology</h3>
+            <ul>
+              <li>Develop and maintain embedded C/C++ firmware for Toyota automotive systems supporting iterative OEM field testing.</li>
+              <li>Architect low-level drivers and HALs for STM32WB, nRF, and PIC platforms, implementing BLE Central/Peripheral communication with custom GATT services and OOB pairing on Zephyr RTOS.</li>
+              <li>Built Python and pytest Hardware-in-the-Loop (HIL) test benches and internal developer tools to automate firmware validation.</li>
+              <li>Debug hardware-software timing issues and edge-case failures on the bench using oscilloscopes, logic analyzers, and JTAG/SWD.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <div class="cv-left">
+            <div class="cv-date">Jan 2023 – Present</div>
+            <div class="cv-loc">Montreal, QC</div>
+          </div>
+          <div class="cv-right">
+            <h3>Avionics Technical Consultant &amp; Former Software Lead, Space Concordia Rocketry Division</h3>
+            <p class="cv-note">Avionics Technical Consultant (Jan 2026 – Present) · Avionics Software Lead (Jan 2023 – Dec 2025)</p>
+            <ul>
+              <li>Led the end-to-end embedded firmware process (application-level FreeRTOS architecture, task scheduling, and C/C++ peripheral drivers) and hands-on hardware troubleshooting across the Rocket Flight Computer, Ground Support Electronics, and Rocket Engine Test Stand DAQ.</li>
+              <li>Performed bench and field hardware-software debugging on custom PCBs, sensor buses, and wiring harnesses using oscilloscopes, logic analyzers, and multimeters during bring-up, static-fire campaigns, and launch operations.</li>
+              <li>Co-developed the Yamcs Mission Control ground station and multithreaded Python UDP/TCP telemetry router used to interface with and control rocket subsystems during live tests.</li>
+              <li>Coordinated subsystem integration with mechanical and propulsion leads, mentored student developers, ran C/C++ code reviews, and now advise the team during hardware schematic and architecture reviews.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <div class="cv-left">
+            <div class="cv-date">May – Sept 2022</div>
+            <div class="cv-loc">Mirabel, QC</div>
+          </div>
+          <div class="cv-right">
+            <h3>Avionics Intern, L3Harris</h3>
+            <ul>
+              <li>Analyzed and compared detailed electrical schematics for aircraft projects, compiling design differences for equivalency checks.</li>
+              <li>Reviewed technical publications and documented discrepancies so aircraft systems and wiring were reflected accurately.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <div class="cv-left">
+            <div class="cv-date">Sept 2020 – May 2021</div>
+            <div class="cv-loc">Montreal, QC</div>
+          </div>
+          <div class="cv-right">
+            <h3>Software Developer Intern, Bombardier</h3>
+            <ul>
+              <li>Built a Python tool using the AFEM library to automate finite element meshing of aircraft structural components (spars, ribs) for downstream Nastran analysis.</li>
+              <li>Developed a PyQt graphical interface so engineers could configure meshing parameters without modifying backend code.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <div class="cv-left">
+            <div class="cv-date">Graduated 2024</div>
+            <div class="cv-loc">Montreal, QC</div>
+          </div>
+          <div class="cv-right">
+            <h3>B.Eng. Aerospace Engineering, Concordia University</h3>
+            <p class="cv-note">Concentration in Avionics and Aerospace Systems · Institute for Co-operative Education · GPA: 3.70 / 4.30</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- SKILLS -->
+    <section id="skills" class="block">
+      <div class="block-header">
+        <h2>Technical Skills</h2>
+      </div>
+      <dl class="skills-list">
+        <div class="skill-row">
+          <dt>Languages &amp; RTOS</dt>
+          <dd>C, C++, Python, MATLAB/Simulink, Zephyr RTOS, FreeRTOS, Java, SQL</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Microcontrollers</dt>
+          <dd>STM32 (F4, H7, WB), nRF52/53, NXP Kinetis (ARM Cortex-M4F), Teensy 4.1 / 3.6, PIC (16/18/32-bit)</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Protocols &amp; Buses</dt>
+          <dd>SPI, I2C, UART, Ethernet (TCP/UDP), BLE (GATT, OOB Pairing), GNSS / IMU interfaces</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Testing &amp; Lab</dt>
+          <dd>pytest, Hardware-in-the-Loop (HIL) &amp; SIL Testing, Requirement-Based Testing, Oscilloscopes, Logic Analyzers, JTAG/SWD</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Hardware &amp; Tools</dt>
+          <dd>KiCad, Altium Designer, Git/GitLab, Wireshark, Yamcs, LabVIEW, NI FlexLogger, PyQt, SCADE, DO-178C</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Languages</dt>
+          <dd>English (Fluent), French (Fluent), Tamil (Spoken)</dd>
+        </div>
+      </dl>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- CONTACT -->
+    <section id="contact" class="block contact-block">
+      <h2>Contact</h2>
+      <p>
+        Based in Laval, QC (Greater Montreal) and open to embedded systems, firmware, avionics, hardware, and test engineering opportunities.
+      </p>
+      <p class="contact-links">
+        <a href="mailto:pranavaa.kirupakaran@gmail.com">pranavaa.kirupakaran@gmail.com</a>
+        <span class="sep">·</span>
+        <a href="https://www.linkedin.com/in/pranavaa-kirupakaran-777b2735b" target="_blank" rel="noopener">LinkedIn</a>
+        <span class="sep">·</span>
+        <a href="tel:5149937438">514-993-7438</a>
+        <span class="sep">·</span>
+        <a href="assets/Pranavaa_Kirupakaran_CV_2026.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <span>Pranavaa Kirupakaran</span>
+    <span>Montreal, Quebec</span>
+  </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <article class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-bar">
+      <span class="modal-kicker" id="modalOrg"></span>
+      <button class="close-btn" id="closeModalBtn" aria-label="Close">Close ✕</button>
+    </div>
+    <div class="modal-scroll" id="modalBody"></div>
+  </article>
+
+  <script src="script.js"></script>
+</body>
+</html>
